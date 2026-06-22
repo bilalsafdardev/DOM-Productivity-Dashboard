@@ -1,2 +1,2 @@
 # DOM-Productivity-Dashboard
-This is a Project on DOM and it's manipulation to solidify my own learning of Javascript
+This Project on DOM and it's manipulation is to solidify my own learning of Javascript Concepts by building a Productivity Dashboard with HTML, SCSS, & VAnilla JS.
